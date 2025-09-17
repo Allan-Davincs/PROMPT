@@ -1,0 +1,65 @@
+{
+  "source": "selfie_headshot.jpg",
+  "operations": [
+    {
+      "op": "background",
+      "params": {
+        "action": "blur",
+        "method": "lens",
+        "blur_radius": 8,
+        "subject_detection": "ai",
+        "blur_shape": "hexagonal",
+        "highlight_brightness": 2
+      }
+    },
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": 0.2,
+        "contrast": 10,
+        "highlights": -15,
+        "shadows": 5
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "white_balance": "auto",
+        "vibrance": 5,
+        "saturation": 3
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "subject",
+        "action": "mask_invert",
+        "clarity": 10,
+        "sharpness": 15
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "eyes",
+        "action": "brush",
+        "exposure": 0.15,
+        "sharpness": 10,
+        "feather": 85
+      }
+    },
+    {
+      "op": "tones",
+      "params": {
+        "skin_tone_protection": true,
+        "skin_smoothness": 10
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 92,
+    "size": {"width": 1080, "height": 1350}
+  },
+  "notes": "Focus is on creating a professional, creamy bokeh effect behind the subject. AI subject detection ensures a clean mask between hair and background. The subject is subtly sharpened and brightened to make them 'pop' from the blurred background. Keep skin looking natural and matte."
+}

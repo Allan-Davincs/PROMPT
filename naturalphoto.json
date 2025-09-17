@@ -1,0 +1,13 @@
+{
+  "source": "camera_image_1.jpg",
+  "operations": [
+    {"op":"color","params":{"white_balance":"auto","temperature":-50,"tint":5,"vibrance":10,"saturation":5,"contrast":6}},
+    {"op":"exposure","params":{"exposure_ev":0.2,"highlights":-15,"shadows":10,"whites":5,"blacks":-5}},
+    {"op":"retouch","params":{"remove_dust":true,"remove_scratches":true,"heal_strength":0.6,"auto_detect":true}},
+    {"op":"tones","params":{"curve":"soft_contrast","skin_tone_protection":true,"midtone_balance":0.1}},
+    {"op":"background","params":{"action":"enhance","method":"blur","blur_radius":5,"replace":false}},
+    {"op":"sharpen","params":{"amount":0.18,"radius":1.0,"masking":0.3}}
+  ],
+  "output":{"format":"jpg","quality":92,"size":{"width":1080,"height":1350}},
+  "notes":"Soft natural portrait correction, clean background, subtle warmth."
+}

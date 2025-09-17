@@ -1,0 +1,57 @@
+{
+  "source": "action_selfie.dng",
+  "operations": [
+    {
+      "op": "background",
+      "params": {
+        "action": "blur",
+        "method": "motion",
+        "blur_radius": 12,
+        "blur_angle": "0",
+        "subject_detection": "ai",
+        "subject_anchoring": "strong"
+      }
+    },
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": 0.4,
+        "contrast": 15,
+        "highlights": -10,
+        "shadows": 20,
+        "blacks": -8
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "white_balance": 5600,
+        "temperature": 5,
+        "vibrance": 20,
+        "saturation": 8
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "subject",
+        "action": "mask_invert",
+        "sharpness": 25,
+        "noise_reduction": 15
+      }
+    },
+    {
+      "op": "effects",
+      "params": {
+        "dehaze": 5,
+        "texture": 10
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 90,
+    "size": {"width": 1350, "height": 1080}
+  },
+  "notes": "Create a sense of speed and energy. Use a linear motion blur on the background to simulate movement. The subject must remain tack sharp (use strong AI anchoring). Boost colors and vibrancy for a lively, outdoor feel. Add texture and dehaze for clarity. Crop to a landscape orientation for a cinematic feel."
+}

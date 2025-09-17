@@ -1,0 +1,13 @@
+{
+  "source": "camera_image_4.jpg",
+  "operations": [
+    {"op":"color","params":{"white_balance":"auto","temperature":-10,"tint":2,"vibrance":8,"saturation":6,"contrast":7}},
+    {"op":"exposure","params":{"exposure_ev":0.1,"highlights":-20,"shadows":12}},
+    {"op":"retouch","params":{"remove_dust":true,"remove_scratches":true,"heal_strength":0.9,"auto_detect":true}},
+    {"op":"tones","params":{"curve":"soft_contrast","midtone_balance":0.12}},
+    {"op":"background","params":{"action":"enhance","method":"blur","blur_radius":3,"replace":false}},
+    {"op":"sharpen","params":{"amount":0.2,"radius":1.0,"masking":0.25}}
+  ],
+  "output":{"format":"jpg","quality":90,"size":{"width":2048,"height":1536}},
+  "notes":"Restore old photo: remove dust/scratches, balanced tones, subtle enhancement."
+}

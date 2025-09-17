@@ -1,0 +1,54 @@
+{
+  "source": "subject_full_body.jpg",
+  "operations": [
+    {
+      "op": "composite",
+      "params": {
+        "action": "jersey_swap",
+        "jersey_template": "real_madrid_home_24_25",
+        "player_number": 9,
+        "player_name": "Bellingham",
+        "color_match_source": true,
+        "shadows_source": true,
+        "texture_blend": 15
+      }
+    },
+    {
+      "op": "geometry",
+      "params": {
+        "warp_jersey_fit": "muscle_fit",
+        "fabric_wrinkle_intensity": 0.3
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "white_balance": 6000,
+        "vibrance": 20,
+        "saturation": 10
+      }
+    },
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": 0.2,
+        "contrast": 12,
+        "highlights": -10
+      }
+    },
+    {
+      "op": "background",
+      "params": {
+        "action": "replace",
+        "method": "santiago_bernabeu_stadium",
+        "blur_foreground_subject": true
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 90,
+    "size": {"width": 1920, "height": 1080}
+  },
+  "notes": "The key is realism. Perfectly match the lighting and color temperature of the source photo to the new jersey. Add subtle fabric wrinkles and ensure the jersey fits the body shape naturally. Placing the subject in a realistic environment (like the stadium) completes the illusion."
+}

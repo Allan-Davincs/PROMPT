@@ -1,0 +1,66 @@
+{
+  "source": "camera_image.jpg",
+  "operations": [
+    {
+      "op": "color",
+      "params": {
+        "white_balance": "auto",
+        "temperature": 0,
+        "tint": 0,
+        "vibrance": 12,
+        "saturation": 6,
+        "contrast": 8
+      }
+    },
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": 0.1,
+        "highlights": -20,
+        "shadows": 15,
+        "blacks": -5,
+        "whites": 5
+      }
+    },
+    {
+      "op": "retouch",
+      "params": {
+        "remove_dust": true,
+        "remove_scratches": true,
+        "heal_strength": 0.7,
+        "auto_detect": true
+      }
+    },
+    {
+      "op": "tones",
+      "params": {
+        "curve": "soft_contrast",
+        "skin_tone_protection": true,
+        "midtone_balance": 0.1
+      }
+    },
+    {
+      "op": "background",
+      "params": {
+        "action": "enhance",
+        "method": "clean",
+        "blur_radius": 4,
+        "replace": false
+      }
+    },
+    {
+      "op": "sharpen",
+      "params": {
+        "amount": 0.2,
+        "radius": 1.0,
+        "masking": 0.25
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 90,
+    "size": {"width": 1920, "height": 1080}
+  },
+  "notes": "Apply natural color correction, remove dust/scratches, keep skin tones natural, and improve background without looking artificial."
+}

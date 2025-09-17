@@ -1,0 +1,74 @@
+{
+  "source": "profile_pic_original.jpg",
+  "operations": [
+    {
+      "op": "crop",
+      "params": {
+        "ratio": "1:1",
+        "position": "face_center"
+      }
+    },
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": 0.4,
+        "contrast": 8,
+        "highlights": -15,
+        "shadows": 15,
+        "whites": 5,
+        "blacks": -5
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "white_balance": "auto",
+        "vibrance": 10,
+        "saturation": 2
+      }
+    },
+    {
+      "op": "retouch",
+      "params": {
+        "remove_blemishes": true,
+        "reduce_shiny_spots": true,
+        "whiten_teeth": 10,
+        "heal_strength": 0.4
+      }
+    },
+    {
+      "op": "background",
+      "params": {
+        "action": "clean",
+        "method": "blur",
+        "blur_radius": 3,
+        "color": "neutral_gray"
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "eyes",
+        "action": "brush",
+        "exposure": 0.2,
+        "clarity": 12,
+        "sharpness": 8,
+        "feather": 90
+      }
+    },
+    {
+      "op": "sharpen",
+      "params": {
+        "amount": 0.5,
+        "radius": 0.8,
+        "masking": 25
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 90,
+    "size": {"width": 800, "height": 800}
+  },
+  "notes": "GOAL: Approachable, professional, and trustworthy. Brighten the image and ensure the face is well-lit. Clean up the background to avoid distractions. Enhance the eyes subtly—they are the most important feature. All retouching must be natural and minimal. Final output is a perfect square optimized for web profiles."
+}

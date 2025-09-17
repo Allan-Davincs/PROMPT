@@ -1,0 +1,58 @@
+{
+  "source": "portrait_face_forward.jpg",
+  "operations": [
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "eye_socket",
+        "action": "brush",
+        "color_tint": ["#330033", "#660000", "#ff0000"],
+        "saturation": 40,
+        "flow": 30,
+        "feather": 95
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "bruise_center",
+        "action": "brush",
+        "color_tint": ["#4b0082"],
+        "exposure": -0.7,
+        "clarity": -10,
+        "feather": 80
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "swelling",
+        "action": "brush",
+        "exposure": 0.2,
+        "clarity": -20,
+        "texture": -30,
+        "feather": 90
+      }
+    },
+    {
+      "op": "texture",
+      "params": {
+        "skin_pores_visibility": 5,
+        "skin_shininess": 25
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "temperature": -5,
+        "saturation": -5
+      }
+    }
+  ],
+  "output": {
+    "format": "png",
+    "quality": 100,
+    "size": {"width": 1200, "height": 1200}
+  },
+  "notes": "Build the bruise in layers: deep purple/red in the center, fading to reds and yellows around the edges. Use negative clarity and texture to simulate swollen, smooth skin. Add a slight shine to the swollen area. Keep the rest of the image slightly desaturated and cool to sell the effect."
+}

@@ -1,0 +1,59 @@
+{
+  "source": "portrait_nef.nef",
+  "operations": [
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": -0.3,
+        "contrast": 25,
+        "highlights": -15,
+        "shadows": 10,
+        "whites": 20,
+        "blacks": -20
+      }
+    },
+    {
+      "op": "bw_convert",
+      "params": {
+        "method": "channel_mixer",
+        "red_filter": 30,
+        "green_filter": 40,
+        "blue_filter": 30,
+        "contrast": 15
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "eyes",
+        "action": "brush",
+        "exposure": 0.3,
+        "sharpness": 15,
+        "feather": 85
+      }
+    },
+    {
+      "op": "vignette",
+      "params": {
+        "amount": -15,
+        "midpoint": 50,
+        "roundness": 0,
+        "feather": 75
+      }
+    },
+    {
+      "op": "sharpen",
+      "params": {
+        "amount": 0.7,
+        "radius": 1.2,
+        "masking": 40
+      }
+    }
+  ],
+  "output": {
+    "format": "tiff",
+    "quality": 100,
+    "size": {"width": 3000, "height": 2000}
+  },
+  "notes": "Aim for a high-contrast, gritty, and emotional B&W conversion. Dodge the eyes to make them pop. Use a subtle vignette to focus attention on the subject's face."
+}

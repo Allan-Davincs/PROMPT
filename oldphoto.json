@@ -1,0 +1,55 @@
+{
+  "source": "old_photo_scan.tif",
+  "operations": [
+    {
+      "op": "retouch",
+      "params": {
+        "remove_dust": true,
+        "remove_scratches": true,
+        "heal_strength": 0.9,
+        "auto_detect": true,
+        "manual_spot_removal": ["top_left_corner_rip", "stain_near_chin"]
+      }
+    },
+    {
+      "op": "exposure",
+      "params": {
+        "contrast": 10,
+        "blacks": -10,
+        "whites": 5
+      }
+    },
+    {
+      "op": "colorize",
+      "params": {
+        "mode": "ai_assist",
+        "hue_skin": 25,
+        "saturation_skin": 15,
+        "hue_sky": 210,
+        "saturation_sky": 30,
+        "overall_fidelity": 0.8
+      }
+    },
+    {
+      "op": "tones",
+      "params": {
+        "curve": "linear",
+        "midtone_balance": 0.2
+      }
+    },
+    {
+      "op": "grain",
+      "params": {
+        "amount": 5,
+        "size": 3,
+        "roughness": 50
+      }
+    }
+  ],
+  "output": {
+    "format": "png",
+    "quality": 100,
+    "size": {"width": 4000, "height": 3000}
+  },
+  "notes": "Primary goal is preservation. Remove all physical damage from the scan. AI colorization should be subtle and believable, not oversaturated. Add a slight grain to match the original photo's texture and blend the new color work."
+}

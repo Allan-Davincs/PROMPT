@@ -1,0 +1,68 @@
+{
+  "source": "selfie_portrait.cr2",
+  "operations": [
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": 0.3,
+        "contrast": 5,
+        "highlights": -10,
+        "shadows": 10,
+        "whites": 5,
+        "blacks": -5
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "white_balance": "auto",
+        "temperature": 0,
+        "tint": 0,
+        "vibrance": 8,
+        "saturation": 2
+      }
+    },
+    {
+      "op": "retouch",
+      "params": {
+        "remove_dust": true,
+        "auto_detect": true,
+        "heal_strength": 0.5,
+        "reduce_shiny_spots": ["forehead", "nose", "chin"]
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "eyes",
+        "action": "brush",
+        "exposure": 0.2,
+        "clarity": 10,
+        "sharpness": 5,
+        "feather": 90
+      }
+    },
+    {
+      "op": "tones",
+      "params": {
+        "skin_tone_protection": true,
+        "skin_smoothness": 15,
+        "midtone_balance": 0.1
+      }
+    },
+    {
+      "op": "sharpen",
+      "params": {
+        "amount": 0.4,
+        "radius": 1.0,
+        "masking": 20
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 90,
+    "size": {"width": 1080, "height": 1350}
+  },
+  "notes": "Goal is a natural, polished look. Brighten the image slightly and open up shadows. Enhance eye clarity subtly. Reduce any shiny/oily spots on the skin without making it look plastic. Protect natural skin tones. Sharpen details, especially hair and eyes. Final crop is ideal for social media (e.g., Instagram portrait)."
+}

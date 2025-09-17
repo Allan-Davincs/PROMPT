@@ -1,0 +1,13 @@
+{
+  "source": "camera_image_2.jpg",
+  "operations": [
+    {"op":"color","params":{"white_balance":"daylight","temperature":100,"tint":0,"vibrance":18,"saturation":10,"contrast":12}},
+    {"op":"exposure","params":{"exposure_ev":0.1,"highlights":-25,"shadows":20,"whites":8,"blacks":-3}},
+    {"op":"retouch","params":{"remove_dust":true,"remove_scratches":true,"heal_strength":0.8,"auto_detect":true}},
+    {"op":"tones","params":{"curve":"medium_contrast","midtone_balance":0.15}},
+    {"op":"background","params":{"action":"enhance","method":"clarity","blur_radius":0,"replace":false}},
+    {"op":"sharpen","params":{"amount":0.25,"radius":1.2,"masking":0.2}}
+  ],
+  "output":{"format":"jpg","quality":95,"size":{"width":3840,"height":2160}},
+  "notes":"Vibrant outdoor shot, dust/scratches removed, enhanced clarity, natural tones."
+}

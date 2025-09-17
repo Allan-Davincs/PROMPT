@@ -1,0 +1,59 @@
+{
+  "source": "selfie_neutral.jpg",
+  "operations": [
+    {
+      "op": "effects",
+      "params": {
+        "effect": "broken_mirror",
+        "crack_pattern": "spiderweb_center",
+        "crack_intensity": 7,
+        "shard_displacement": 3,
+        "reflection_strength": 15,
+        "edge_darkening": 20
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "temperature": -5,
+        "tint": -2,
+        "saturation": -20,
+        "vibrance": -10
+      }
+    },
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": -0.3,
+        "contrast": 25,
+        "highlights": -30,
+        "shadows": -15
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "eyes",
+        "action": "brush",
+        "exposure": 0.4,
+        "clarity": 20,
+        "saturation": -10,
+        "feather": 50
+      }
+    },
+    {
+      "op": "grain",
+      "params": {
+        "amount": 15,
+        "size": 2,
+        "roughness": 60
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 95,
+    "size": {"width": 1500, "height": 1500}
+  },
+  "notes": "Aim for a cold, desaturated, high-contrast look to enhance the dramatic effect. The cracks should look realistic with slight reflections. Dodge and clarify the eyes to make them the focal point through the broken glass. Add film grain for a gritty texture."
+}

@@ -1,0 +1,57 @@
+{
+  "source": "milky_way_stack.tif",
+  "operations": [
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": 0.8,
+        "contrast": 20,
+        "blacks": -25,
+        "whites": 15
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "saturation": 25,
+        "vibrance": 30,
+        "temperature": 4200,
+        "tint": 5
+      }
+    },
+    {
+      "op": "specialized",
+      "params": {
+        "dehaze": 10,
+        "noise_reduction_luminance": 20,
+        "noise_reduction_color": 25,
+        "detail_preservation": 70
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "sky",
+        "action": "gradient",
+        "clarity": 15,
+        "sharpness": 10
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "foreground",
+        "action": "brush",
+        "exposure": 0.5,
+        "clarity": 10,
+        "color": 2200
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 95,
+    "size": {"width": 2048, "height": 1365}
+  },
+  "notes": "Emphasize the core of the Milky Way. Reduce noise without smearing fine stars. Boost the colors of the nebulae subtly. Brighten the foreground landscape just enough to see detail without making it look like daytime."
+}

@@ -1,0 +1,56 @@
+{
+  "source": "modern_street.jpg",
+  "operations": [
+    {
+      "op": "color",
+      "params": {
+        "temperature": 10,
+        "tint": 5,
+        "vibrance": -10,
+        "saturation": -5
+      }
+    },
+    {
+      "op": "exposure",
+      "params": {
+        "contrast": -10,
+        "highlights": -30,
+        "whites": -10,
+        "blacks": 5
+      }
+    },
+    {
+      "op": "tones",
+      "params": {
+        "curve": "s_shaped_soft",
+        "split_toning_shadows_hue": 40,
+        "split_toning_shadows_saturation": 10,
+        "split_toning_highlights_hue": 220,
+        "split_toning_highlights_saturation": 10
+      }
+    },
+    {
+      "op": "grain",
+      "params": {
+        "amount": 25,
+        "size": 4,
+        "roughness": 60
+      }
+    },
+    {
+      "op": "effects",
+      "params": {
+        "vignette_amount": -25,
+        "vignette_midpoint": 30,
+        "light_leak": "warm_01",
+        "light_leak_opacity": 0.15
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 90,
+    "size": {"width": 1600, "height": 1200}
+  },
+  "notes": "Emulate the look of aged Kodak Gold film. Desaturate slightly, reduce contrast, and add warm shadows/cool highlights. Apply a heavy, realistic film grain and a subtle light leak for authenticity."
+}

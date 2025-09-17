@@ -1,0 +1,12 @@
+{
+  "source": "camera_image_3.jpg",
+  "operations": [
+    {"op":"color","params":{"white_balance":"auto","temperature":0,"tint":0,"vibrance":5,"saturation":3,"contrast":5}},
+    {"op":"retouch","params":{"remove_dust":true,"remove_scratches":true,"heal_strength":0.9,"auto_detect":true}},
+    {"op":"tones","params":{"curve":"linear","midtone_balance":0}},
+    {"op":"background","params":{"action":"replace","method":"pure_white","blur_radius":0,"replace":true}},
+    {"op":"sharpen","params":{"amount":0.3,"radius":0.8,"masking":0.2}}
+  ],
+  "output":{"format":"png","quality":100,"size":{"width":2000,"height":2000}},
+  "notes":"E-commerce product: pure white background, remove dust/scratches, natural colors."
+}

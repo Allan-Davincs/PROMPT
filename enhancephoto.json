@@ -1,0 +1,57 @@
+{
+  "source": "living_room_raw.cr2",
+  "operations": [
+    {
+      "op": "exposure",
+      "params": {
+        "exposure_ev": 0.5,
+        "highlights": -35,
+        "shadows": 25,
+        "whites": 10,
+        "blacks": -8
+      }
+    },
+    {
+      "op": "color",
+      "params": {
+        "white_balance": 5500,
+        "temperature": 5,
+        "tint": 0,
+        "vibrance": 10,
+        "saturation": 5
+      }
+    },
+    {
+      "op": "geometry",
+      "params": {
+        "vertical_transform": 1,
+        "horizontal_transform": 0,
+        "rotate_angle": 0.5,
+        "lens_correction": true
+      }
+    },
+    {
+      "op": "local_adjust",
+      "params": {
+        "area": "windows",
+        "action": "mask",
+        "exposure": -0.7,
+        "highlights": -100
+      }
+    },
+    {
+      "op": "sharpen",
+      "params": {
+        "amount": 0.4,
+        "radius": 0.8,
+        "masking": 10
+      }
+    }
+  ],
+  "output": {
+    "format": "jpg",
+    "quality": 90,
+    "size": {"width": 2400, "height": 1600}
+  },
+  "notes": "Goal is to make the room look bright, airy, and inviting. Correct lens distortion from wide-angle. Recover blown-out window views. Keep colors warm and realistic."
+}
